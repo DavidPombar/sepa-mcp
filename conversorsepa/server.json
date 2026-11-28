@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "es.conversorsepa/sepa",
+  "title": "ConversorSEPA",
+  "description": "SEPA: valida IBAN, ID de acreedor y XML SEPA; crea ficheros pain.001 y pain.008 desde tu cuenta.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.conversorsepa.es/blog/servidor-mcp-sepa",
+  "repository": {
+    "url": "https://github.com/DavidPombar/sepa-mcp",
+    "source": "github",
+    "subfolder": "conversorsepa"
+  },
+  "icons": [
+    {
+      "src": "https://www.conversorsepa.es/favicon/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://www.conversorsepa.es/favicon/android-chrome-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.conversorsepa.es/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Opcional: 'Bearer <API key>' de tu cuenta ConversorSEPA para las herramientas de cuenta. Las gratuitas no lo piden.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://www.conversorsepa.es/mcp/account"
+    }
+  ]
+}

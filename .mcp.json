@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "conversorsepa": {
+      "type": "http",
+      "url": "https://www.conversorsepa.es/mcp/account"
+    },
+    "generatesepa": {
+      "type": "http",
+      "url": "https://www.generatesepa.com/mcp/account"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.generatesepa/sepa",
+  "title": "GenerateSEPA",
+  "description": "Validate IBAN, SEPA creditor ID and SEPA XML, make GiroCodes; create pain.001/008 from your account.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.generatesepa.com/blog/sepa-mcp-server",
+  "repository": {
+    "url": "https://github.com/DavidPombar/sepa-mcp",
+    "source": "github",
+    "subfolder": "generatesepa"
+  },
+  "icons": [
+    {
+      "src": "https://www.generatesepa.com/favicon/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://www.generatesepa.com/favicon/android-chrome-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.generatesepa.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: 'Bearer <API key>' of your GenerateSEPA account for account tools. Free tools work without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://www.generatesepa.com/mcp/account"
+    }
+  ]
+}

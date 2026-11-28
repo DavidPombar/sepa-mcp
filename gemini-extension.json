@@ -1,0 +1,10 @@
+{
+  "name": "generatesepa",
+  "version": "1.0.0",
+  "description": "SEPA tools: validate IBANs, SEPA creditor IDs and SEPA XML, make GiroCodes, and create pain.001 and pain.008 files from your GenerateSEPA account.",
+  "mcpServers": {
+    "generatesepa": {
+      "httpUrl": "https://www.generatesepa.com/mcp"
+    }
+  }
+}
