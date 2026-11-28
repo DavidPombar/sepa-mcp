@@ -1,5 +1,8 @@
 # SEPA MCP servers: ConversorSEPA and GenerateSEPA
 
+[![GenerateSEPA MCP connector](https://glama.ai/mcp/connectors/com.generatesepa/sepa/badges/score.svg)](https://glama.ai/mcp/connectors/com.generatesepa/sepa)
+[![ConversorSEPA MCP connector](https://glama.ai/mcp/connectors/es.conversorsepa/sepa/badges/score.svg)](https://glama.ai/mcp/connectors/es.conversorsepa/sepa)
+
 Official remote [MCP](https://modelcontextprotocol.io) servers for SEPA payments, run by the team behind
 [ConversorSEPA](https://www.conversorsepa.es) (Spanish) and [GenerateSEPA](https://www.generatesepa.com)
 (English, German, French and Dutch). Your AI assistant can validate IBANs and SEPA files, and create SEPA XML
